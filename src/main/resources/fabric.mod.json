@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "brancos-additions",
+	"version": "${version}",
+	"name": "Branco's Additions",
+	"description": "This mod adds structures, blocks and some items to change a bit your world!",
+	"authors": [
+		"Brancojucabala"
+	],
+	"contact": {
+		"homepage": "https://github.com/Brancojucabala",
+		"sources": "https://github.com/MineMods/Brancos-Additions"
+	},
+	"license": "MIT",
+	"icon": "assets/brancos-additions/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.brancojucabala.brancos_additions.BrancosAdditions"
+		],
+		"fabric-datagen": [
+			"net.brancojucabala.brancos_additions.BrancosAdditionsDataGenerator"
+		],
+		"client": [
+			"net.brancojucabala.brancos_additions.BAClient"
+		]
+	},
+	"mixins": [
+		"brancos-additions.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
